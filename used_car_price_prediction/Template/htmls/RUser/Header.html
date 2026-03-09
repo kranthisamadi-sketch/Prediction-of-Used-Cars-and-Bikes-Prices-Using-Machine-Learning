@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Remote User</title>
+<link href="https://fonts.googleapis.com/css?family=Russo+One" rel="stylesheet">
+<style>
+  
+    h1{
+    color:white;
+    }
+.topnav {
+  overflow: hidden;
+  background-color:yellowgreen;
+}
+
+.topnav a {
+  float: left;
+  color:white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+  border-radius: 7px;
+  transition: 0.7s;
+  
+}
+
+.topnav a:hover {
+  background-color:whitesmoke;
+  color:yellowgreen;
+}
+
+
+
+.style1 {
+  color: yellowgreen;
+  background-color: whitesmoke;
+  border-radius: 10px;
+}
+</style>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"></head>
+<body>
+
+<h1 align="center" class="style1">Prediction Of Used Cars and Bikes Prices Using Machine Learning Models</h1>
+
+<div  class="topnav">
+
+     <a  href="{% url 'predict_used_car_price_type' %}">PREDICT USED CAR PRICE</a>
+	 <a  href="{% url 'predict_used_bike_price_type' %}">PREDICT USED BIKE PRICE</a>
+     <a href="{% url 'ViewYourProfile' %}">VIEW YOUR PROFILE</a>
+     <a href="{% url 'login' %}">LOGOUT</a>
+</div>
+
+<div class="mainholder">
+{% block userblock %}
+{% endblock %}
+</div>
+</body>
+</html>

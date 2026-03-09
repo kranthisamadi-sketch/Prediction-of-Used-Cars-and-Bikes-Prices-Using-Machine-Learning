@@ -1,0 +1,232 @@
+{% extends 'RUser/Header.html' %}
+{% block userblock %}
+
+
+<link rel="icon" href="images/icon.png" type="image/x-icon" />
+
+<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Righteous" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Fredoka+One" rel="stylesheet">
+
+
+
+<style>
+  body {
+    background-image: url("https://img.freepik.com/premium-photo/abstract-minimal-gradient-background-design_558873-62536.jpg");
+  }
+  
+
+  .container-fluid {
+    padding: 50px;
+  }
+
+  .container {
+    background-color: white;
+    padding: 50px;
+  }
+
+  #title {
+    font-family: 'Fredoka One', cursive;
+  }
+
+  .text-uppercase {
+    font-family: 'Righteous', cursive;
+
+  }
+
+  .tweettext {
+
+    border: 2px solid yellowgreen;
+    width: 904px;
+    height: 202px;
+    overflow: scroll;
+    background-color: ;
+  }
+
+  .style1 {
+    color: yellowgreen;
+    font-weight: bold;
+    background-color: whitesmoke;
+  }
+
+  .style4 {
+    color: white;
+    font-weight: bold;
+  }
+
+  .style6 {
+    font-size: 24px;
+    color: white;
+    font-weight: bold;
+  }
+
+  .style7 {
+    color: #FFF;
+    border-radius: 10px;
+  }
+  .style27{
+    color: yellowgreen;
+    padding-left: 450px;
+    background-color: whitesmoke;
+    font-size: large;
+  }
+  input[type-submit]{
+    padding: 5px 7px;
+
+  }
+  .style74{
+    color:white;
+    background-color: yellowgreen;
+    border-radius: 10px;
+    font-family: 'Righteous';
+    font-size: large;
+
+  }
+  .sub{
+    color:yellowgreen;
+    background-color:white ;
+    padding: 7px 9px;
+    border-radius: 5px;
+    border-color: rgba(0, 0, 0, 0.34);
+    font-family: 'Righteous';
+  }
+  .sub:hover{
+    color:white;
+    background-color: yellowgreen;
+    transition: 0.4s;
+    cursor: pointer;
+  }
+  
+</style>
+
+<body>
+  <div class="container-fluid">
+    <div class="container">
+
+      <div class="row">
+        <div class="col-md-5">
+
+          <form role="form" method="POST">
+            {% csrf_token %}
+            <fieldset>
+              <p class="text-uppercase pull-center style27">PREDICTION OF CAR PRICE!!! </p>
+              <hr>
+
+              {% csrf_token %}
+              <table width="1023" align="center">
+                <tr>
+                  <td height="44" colspan="4" bgcolor="yellowgreen" style="border-radius: 10px;">
+                    <div align="center" class="style74">ENTER USED CAR DETAILS HERE !!! </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td height="44" bgcolor="yellowgreen" style="border-radius: 10px;">
+                    <div class="style74" align="center">Enter RID</div>
+                  </td>
+                  <td><input type="text" name="RID"></td>
+                  <td bgcolor="yellowgreen" style="border-radius: 10px;">
+                    <div align="center" class="style74">Enter Car_Name</div>
+                  </td>
+                  <td><input type="text" name="Car_Name"></td>
+                </tr>
+                <tr>
+                  <td height="44" bgcolor="yellowgreen" style="border-radius: 10px;">
+                    <div align="center" class="style74" > Enter Location</div>
+                  </td>
+                  <td><input type="text" name="Location"></td>
+                  <td bgcolor="yellowgreen" style="border-radius: 10px;">
+                    <div align="center" class="style74">Enter Car_Year</div>
+                  </td>
+                  <td><input type="text" name="Car_Year"></td>
+                </tr>
+                <tr>
+                  <td height="44" bgcolor="yellowgreen" style="border-radius: 10px;">
+                    <div align="center" class="style74">Enter kilometer</div>
+                  </td>
+                  <td><input type="text" name="kilometer"></td>
+                  <td bgcolor="yellowgreen" style="border-radius: 10px;">
+                    <div align="center" class="style74">Enter Fuel_Type</div>
+                  </td>
+                  <td><input type="text" name="Fuel_Type"></td>
+                </tr>
+                <tr>
+                  <td height="44" bgcolor="yellowgreen" style="border-radius: 10px;">
+                    <div align="center" class="style74">Enter Transmission</div>
+                  </td>
+                  <td><input type="text" name="Transmission"></td>
+                  <td bgcolor="yellowgreen" style="border-radius: 10px;">
+                    <div align="center" class="style74">Enter Owner_Type</div>
+                  </td>
+                  <td><input type="text" name="Owner_Type"></td>
+                </tr>
+                <tr>
+                  <td height="44" bgcolor="yellowgreen" style="border-radius: 10px;">
+                    <div align="center" class="style74">Enter Mileage</div>
+                  </td>
+                  <td><input type="text" name="Mileage"></td>
+                  <td bgcolor="yellowgreen" style="border-radius: 10px;">
+                    <div align="center" class="style74">Enter EngineType</div>
+                  </td>
+                  <td><input type="text" name="Engine"></td>
+                </tr>
+                <tr>
+                  <td height="44" bgcolor="yellowgreen" style="border-radius: 10px;">
+                    <div align="center" class="style74">Enter Power</div>
+                  </td>
+                  <td><input type="text" name="Power"></td>
+                  <td bgcolor="yellowgreen" style="border-radius: 10px;">
+                    <div align="center"  class="style74">Enter Seats</div>
+                  </td>
+                  <td><input type="text" name="Seats"></td>
+                </tr>
+
+                <tr>
+                  <td width="289" height="44" bgcolor="white">&nbsp;</td>
+                  <td width="209">&nbsp;</td>
+                  <td width="331"><input class="sub" name="submit" type="submit" value="Predict"></td>
+                  <td width="174">&nbsp;</td>
+                </tr>
+              </table>
+            </fieldset>
+          </form>
+
+
+          <form role="form" method="POST">
+            {% csrf_token %}
+            <fieldset>
+
+              
+              <div>
+                <table width="590" height="75" border="0" align="center">
+                  <tr>
+                    <td width="382" bgcolor="yellowgreen" style="border-radius: 10px;">
+                      <div align="center"  class="style74" style="font-size: x-large;">Predicted Of Used Car Price ::</div>
+                    </td>
+
+
+
+                    <td width="198" bgcolor="#FFFFFF" style="color:yellowgreen; font-size:20px; font-family:fantasy">
+                      <div align="center">{{objs}}</div>
+                    </td>
+                  </tr>
+                </table>
+
+
+
+              </div>
+
+
+
+
+            </fieldset>
+          </form>
+        </div>
+
+        <div class="col-md-2">
+          <!-------null------>
+        </div>
+      </div>
+    </div>
+  </div>
+  {% endblock %}
+  <tr>

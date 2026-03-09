@@ -1,0 +1,184 @@
+<link href="//maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" rel="stylesheet" id="bootstrap-css">
+{% load static %}
+<!DOCTYPE html>
+
+<html lang="en">
+
+<title>Login</title>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+<head>
+
+	<link rel="icon" href="images/icon.png" type="image/x-icon" />
+
+	<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Righteous" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Fredoka+One" rel="stylesheet">
+
+
+	<style>
+		body {
+			background-image: url("https://cdn.dribbble.com/users/992933/screenshots/4608688/media/6fb631b59a301992af86be612fc1ae24.gif");
+			/* background-image: url("https://www.inovex.de/wp-content/uploads/2019/02/Price-Prediction-in-Online-Car-Marketplaces.png"); */
+			border-image-width: 200px;
+			background-size: 1300px;
+			text-decoration: none;
+
+
+		}
+
+
+		.container-fluid {
+			padding: 100px;
+		}
+
+		.container {
+			background-color: white;
+			padding: 50px;
+		}
+
+		#title {
+			font-family: 'Tahoma' ;
+			font-weight: bold;
+		}
+
+		.text-uppercase {
+			font-family: 'Righteous', cursive;
+
+		}
+
+		.style1 {
+			color: #FF0000;
+			/* font-weight: bold; */
+		}
+
+		.style4 {
+			color: #00FFFF;
+			font-weight: bold;
+		}
+
+		.style5 {
+			font-family: 'Righteous', cursive;
+			color: white;
+			/* font-weight: bold; */
+			font-size: 25px;
+			color: white;
+		}
+
+		.style6 {
+			color: 
+			#ef4949;
+			background-color:whitesmoke;
+			/* font-weight: bold; */
+			border-radius: 15px;
+			padding: 7px 9px;
+		}
+
+
+		.btn:hover {
+			text-decoration: none;
+			background-color: 
+			#00d3d4;
+			color: aliceblue;
+
+		}
+
+		a {
+			color: rgba(0, 0, 0, 0.707);
+			font-family:'Righteous';
+
+		}
+
+		a:hover {
+			text-decoration: none;
+			background-color: 
+			#00d3d4;
+			color: white;
+			transition: 0.4s;
+
+		}
+		.form-group{
+			font-family:'Righteous';
+			color: rgba(0, 0, 0, 0.492);
+			
+		}
+		.form-group:hover{
+			font-family: sans-serif;
+			
+		}
+		::placeholder{
+			border-radius: 5px;
+		}
+
+
+		img {
+			height: 200px;
+			border-radius: 50px;
+
+		}
+		.row{
+			padding-left: 500px;
+		}
+		.btn{
+			font-family:'Righteous';
+			
+		}
+		
+		
+	</style>
+</head>
+
+<body>
+	<div class="container-fluid">
+		<div>
+			<h2 class="style6 text-center" id="title">Prediction Of Used Cars and Bikes Prices Using
+				Machine Learning Models</h2>
+			<p class="text-center">
+				<span class="style1"><small id="passwordHelpInline" class="text-muted"></small></span>
+			</p>
+			<hr>
+			<div class="row">
+
+
+
+
+				<div class="col-md-5">
+					<form method="POST" role="form">
+						{% csrf_token %}
+
+						<fieldset>
+							{% load static %}
+							<img src="https://cdn-icons-gif.flaticon.com/17905/17905775.gif" alt="My image">
+							<p class="style5"> Login Using Your Account: </p>
+
+							<div class="form-group">
+								<input type="text" name="username" placeholder="User Name" required>
+							</div>
+							<div class="form-group">
+								<input type="password" name="password" placeholder="Password" required>
+							</div>
+							<div>
+								<input type="submit" name="submit1" class="btn " value="Login">
+							</div></br>
+
+							<p class="style5"> Login Using Your Account: </p>
+
+							<div>
+
+								<button class="btn"><a href="{% url 'serviceproviderlogin' %}">SERVICE
+										PROVIDER</a></button>
+								<button class="btn "><a href="{% url 'Register1' %}">REGISTER</a></button>
+							</div>
+						</fieldset>
+					</form>
+				</div>
+			</div>
+		</div>
+
+	</div>
+</body>
+
+
+</html>

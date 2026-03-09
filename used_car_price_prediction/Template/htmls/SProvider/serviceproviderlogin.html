@@ -1,0 +1,179 @@
+<link href="//maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" rel="stylesheet" id="bootstrap-css">
+{% load static %}
+<!DOCTYPE html>
+
+<html lang="en">
+
+<title>Login</title>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+<head>
+
+	<link rel="icon" href="images/icon.png" type="image/x-icon" />
+
+	<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Righteous" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Fredoka+One" rel="stylesheet">
+
+
+
+	<style>
+		body {
+			background: url("https://img.freepik.com/premium-photo/abstract-background-design-rough-hardlight-turkish-red-color_851755-124635.jpg?semt=ais_hybrid");
+			background-size: cover;
+			background-color: #eee;
+			background-size: 1400px;
+		}
+
+		.container-fluid {
+			padding: 50px;
+		}
+
+		.container {
+			background-color: white;
+			padding: 50px;
+		}
+
+		#title {
+			font-family: sans-serif
+		}
+
+		.text-uppercase {
+			font-family: 'Righteous', cursive;
+
+		}
+
+		.style1 {
+			color: rgba(255, 42, 0, 0.886);
+			font-weight: bold;
+			background-color: whitesmoke;
+			border-radius: 50px;
+		}
+
+		.style2 {
+			font-family: 'Righteous', cursive;
+			color: white;
+			/* font-weight: bold; */
+			padding-left: 40px;
+			padding-top: 5px;
+			font-size: larger;
+		}
+
+		.style5 {
+			color: #FF0099;
+			font-weight: bold;
+		}
+
+		img {
+			height: 200px;
+			border-radius: 100px;
+		}
+
+		.row {
+
+			padding-left: 350px;
+		}
+
+		.form-group {
+			padding-left: 40px;
+			font-family: 'Righteous';
+		}
+
+		.btn {
+			padding-left: 40px;
+			
+		}
+		
+		.btn2{
+			padding-left: 40px;
+			border-color: white;
+			
+		}
+		a{
+			color:rgba(0, 0, 0, 0.648);
+			font-weight: bold;
+		}
+		
+		a:hover{
+			text-decoration: none;
+			color:rgba(255, 42, 0, 0.886);
+			transition: 0.5s;
+		}
+		button{
+			border-color: aliceblue;
+		}
+		input{
+			border-color: white;
+			
+		}
+		input[type=submit]{
+			font-weight:bold;
+			color: rgba(0, 0, 0, 0.648);
+		}
+		input[type=submit]:hover{
+			color:rgba(255, 42, 0, 0.886);
+			background-color: whitesmoke;
+			cursor: pointer;
+			transition: 0.5s;
+		}
+
+	</style>
+</head>
+
+<body>
+	<div class="container-fluid">
+		<div>
+			<h2 class="text-center style1" id="title">Prediction Of Used Cars and Bikes Prices Using Machine Learning
+				Models</h2>
+
+			</span>
+			<p class="text-center">
+				<span class="style5"><small id="passwordHelpInline" class="text-muted">
+
+
+					</small></span>
+			</p>
+			<hr>
+			<div class="row">
+
+
+				<div class="col-md-2">
+					<!-------null------>
+				</div>
+
+				<div class="col-md-5">
+					<form method="POST" role="form">
+						{% csrf_token %}
+
+						<fieldset>
+							{% load static %}
+							<img src="https://i.pinimg.com/originals/1a/4a/ba/1a4abaa75744981df64291b721d80d42.gif"
+								alt="My image">
+							<p class="style2"> Login Service Provider: </p>
+
+							<div class="form-group">
+								<input type="text" name="username" placeholder="User Name" required>
+							</div>
+							<div class="form-group">
+								<input type="password" name="password" placeholder="Password" required>
+							</div>
+							<div class="btn btn-lg">
+								<input type="submit" name="submit1" value="Login">
+							</div>
+						</fieldset>
+						<br><br>
+						<div class="btn2">
+							<button class="btn-lg"><a href="{% url 'login' %}">User Login</a></button>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+
+	</div>
+</body>
+
+
+</html>

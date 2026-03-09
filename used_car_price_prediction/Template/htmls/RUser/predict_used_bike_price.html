@@ -1,0 +1,220 @@
+{% extends 'RUser/Header.html' %}
+{% block userblock %}
+
+
+<link rel="icon" href="images/icon.png" type="image/x-icon" />
+
+<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Righteous" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Fredoka+One" rel="stylesheet">
+
+
+
+<style>
+	body {
+		background-color: #deffb0;
+	}
+
+	.container-fluid {
+		padding: 50px;
+	}
+
+	.container {
+		background-color: white;
+		padding: 50px;
+	}
+
+	#title {
+		font-family: ;
+	}
+
+	.text-uppercase {
+		font-family: 'Righteous', cuyellowgreen
+	}
+
+	.tweettext {
+
+		border: 2px solid yellowgreen;
+		width: 904px;
+		height: 202px;
+		overflow: scroll;
+		background-color: ;
+	}
+
+	.style1 {
+		color: yellowgreen;
+		font-weight: bold;
+		/* padding-left: 450px; */
+	}
+	.style22{
+		color: yellowgreen;
+		padding-left:450px;
+		background-color: whitesmoke;
+	}
+
+	.style4 {
+		color: white;
+		font-weight: bold;
+	}
+
+	.style6 {
+		font-size: 24px;
+		color: white;
+		font-weight: bold;
+	}
+
+	.style7 {
+		color: white;
+	}
+
+	.btnstyle {
+		width: 150px;
+		height: 40px;
+		border: none;
+		border-radius: 20px;
+		outline: none;
+		background-color:#deffb0;
+		color: rgba(0, 0, 0, 0.567);
+		font-size: 16px;
+		/* font-weight: bold; */
+		font-family: 'Righteous';
+	}
+	.btnstyle:hover{
+		color:white;
+		background-color:yellowgreen;
+		cursor: pointer;
+		transition: 0.4s;
+	}
+	.style72{
+		color:white;
+		border-radius: 4px;
+		background-color: yellowgreen;
+		font-family: 'Arial';
+		
+
+	}
+	.style73{
+		color:white;
+		border-radius: 4px;
+		background-color: yellowgreen;
+		font-family: 'Righteous';
+		font-size: 23px;
+		border-radius: 6px;
+	}
+</style>
+
+<body>
+	<div class="container-fluid">
+		<div class="container">
+
+			<div class="row">
+				<div class="col-md-5">
+
+					<form role="form" method="POST">
+						{% csrf_token %}
+						<fieldset>
+							<p class="text-uppercase pull-center style22">PREDICTION OF BIKE PRICE!!! </p>
+							<hr>
+
+							{% csrf_token %}
+							<table align="center">
+								<tr>
+									<td height="44" colspan="2" bgcolor="yellowgreen" class="style72">
+										<div align="center"><b>ENTER USED BIKE DETAILS HERE !!!</b> </div>
+									</td>
+								</tr>
+								<tr>
+									<td bgcolor="yellowgreen" class="style72">
+										<div align="center"
+												><b>Enter Bike_Name</b></div>
+									</td>
+									<td><input type="text" name="bike_name"></td>
+								</tr>
+								<tr>
+									<td bgcolor="yellowgreen" class="style72">
+										<div align="center"
+												><b>Enter City</b></div>
+									</td>
+									<td><input type="text" name="city"></td>
+								</tr>
+								<tr>
+									<td bgcolor="yellowgreen" class="style72">
+										<div align="center"><b>Enter KMS_Driven</b></div>
+									</td>
+									<td><input type="text" name="kms_driven"></td>
+								</tr>
+								<tr>
+									<td bgcolor="yellowgreen" class="style72">
+										<div align="center"><b>Enter Owner_Type</b></div>
+									</td>
+									<td><input type="text" name="owner"></td>
+								</tr>
+								<tr>
+									<td bgcolor="yellowgreen" class="style72">
+										<div align="center"><b>Enter Age</b></div>
+									</td>
+									<td><input type="text" name="age"></td>
+								</tr>
+								<tr>
+									<td bgcolor="yellowgreen" class="style72">
+										<div align="center"><b>Enter Brand_Name</b></div>
+									</td>
+									<td><input type="text" name="brand_name"></td>
+								</tr>
+								<tr>
+									<td bgcolor="yellowgreen" class="style72">
+										<div align="center"><b>Enter Power</b></div>
+									</td>
+									<td><input type="text" name="power"></td>
+								</tr>
+								<tr align="center">
+
+									<td width="331" colspan="2"><input name="submit" type="submit" class="btnstyle"
+											value="Predict"></td>
+									<td width="174">&nbsp;</td>
+								</tr>
+							</table>
+						</fieldset>
+					</form>
+
+
+					<form role="form" method="POST">
+						{% csrf_token %}
+						<fieldset>
+
+							<hr>
+							<div>
+								<table width="590" height="75" border="0" align="center">
+									<tr>
+										<td width="382" bgcolor="yellowgreen" class="style73">
+											<div align="center"> Predicted Of Used Bike Price :: </div>
+										</td>
+
+
+
+										<td width="198" bgcolor="yellowgreen"
+											style="color:white; font-size:20px; font-family:'Righteous'">
+											<div align="center">Rs.{{price}}</div>
+										</td>
+									</tr>
+								</table>
+
+
+
+							</div>
+
+
+
+
+						</fieldset>
+					</form>
+				</div>
+
+				<div class="col-md-2">
+					<!-------null------>
+				</div>
+			</div>
+		</div>
+	</div>
+	{% endblock %}
+	<tr>

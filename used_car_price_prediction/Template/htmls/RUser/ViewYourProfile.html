@@ -1,0 +1,113 @@
+{% extends 'RUser/Header.html' %}
+{% block userblock %}
+
+<link rel="icon" href="images/icon.png" type="image/x-icon" />
+
+<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Righteous" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Fredoka+One" rel="stylesheet">
+
+
+
+<style>
+  body {
+    background-image: url("https://img.freepik.com/premium-photo/abstract-minimal-gradient-background-design_558873-62536.jpg");
+  }
+
+  .container-fluid {
+    padding: 50px;
+  }
+
+  .container {
+    background-color:white;
+    padding: 50px;
+    border-radius: 70px;
+  }
+
+  #title {
+    font-family: 'Fredoka One', cursive;
+  }
+
+  .text-uppercase {
+    font-family: 'Righteous', cursive;
+
+  }
+
+  .style2 {
+    color:white;
+    background-color: yellowgreen;
+    border-radius: 7px;
+    padding-left: 10px;
+    padding-top: 2px;
+  }
+  .style9{
+    color:yellowgreen;
+    background-color: whitesmoke;
+    border-radius: 15px;
+    padding-left: 10px;
+    padding-top: 2px;
+  }
+  
+</style>
+
+<body>
+  <div class="container-fluid">
+    <div class="container">
+
+      <div class="row">
+        <div class="col-md-5">
+          <table width="1000" align="center">
+            <tr>
+              <td width="148" height="34"class="style2">Username : </td>
+              <td width="225" class="style9">{{object.username}}</td>
+              <td width="157" class="style7 style2">Email : </td>
+              <td width="321" class="style9">{{object.email}}</td>
+            </tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          
+            <tr>
+              <td height="38" class="style2">Mobile Number :</td>
+              <td class="style9">{{object.phoneno}}</td>
+              <td  class="style7 style2">Gender : </td>
+              <td class="style9">{{object.gender}}</td>
+            </tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+
+            <tr>
+              <td height="34" class="style2">Addres : </td>
+              <td class="style9">{{object.address}}</td>
+              <td class="style7 style2">Country : </td>
+              <td class="style9">{{object.country}}</td>
+            </tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <tr>
+              <td height="32"  class="style2">State : </td>
+              <td class="style9">{{object.state}}</td>
+              <td class="style7 style2">City : </td>
+              <td class="style9">{{object.city}}</td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+          </table>
+        </div>
+
+        <div class="col-md-2">
+          <!-------null------>
+        </div>
+      </div>
+    </div>
+  </div>
+  {% endblock %}

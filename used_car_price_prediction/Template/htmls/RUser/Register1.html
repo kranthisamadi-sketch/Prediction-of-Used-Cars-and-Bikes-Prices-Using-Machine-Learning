@@ -1,0 +1,296 @@
+<link href="//maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" rel="stylesheet" id="bootstrap-css">
+
+{% load static %}
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<title>Register Your Details</title>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+<style type="text/css">
+  <!--
+  .style1 {
+    color: rgb(0, 102, 255);
+    background-color: whitesmoke;
+    border-radius: 10px;
+    /* font-family: sans-serif; */
+    font-weight: bold;
+  }
+  -->
+</style>
+
+<head>
+
+
+
+  <link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Righteous" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Fredoka+One" rel="stylesheet">
+
+
+
+  <style>
+    body {
+      background: url("https://img.freepik.com/free-photo/gradient-blue-abstract-background-smooth-dark-blue-with-black-vignette-studio_1258-68032.jpg?semt=ais_hybrid");
+      background-size: cover;
+    }
+
+    img {
+      height: 300px;
+      width: 500px;
+      border-radius: 70px;
+
+    }
+
+    .container-fluid {
+      padding: 50px;
+    }
+
+    .container {
+      background-color: white;
+      padding: 50px;
+    }
+
+    #title {
+      font-family: sans-serif;
+    }
+
+    .text-uppercase {
+      font-family: 'Righteous', cursive;
+
+    }
+
+    .style2 {
+      color: white;
+      background-color: rgb(0, 102, 255);
+      border-radius: 10px;
+      padding-left: 10px;
+    }
+
+    .style3 {
+      color: #FFFFFF;
+    }
+
+    .style5 {
+      font-weight: bold
+    }
+
+    .style6 {
+      color:black;
+      font-weight: bold;
+      border-width: 20px;
+      background-size: 20px;
+
+    }
+    a{
+      color:black;
+      background-color: whitesmoke;
+      border-radius: 4px;
+      border-width: 30px;
+      text-decoration: none;
+      background-size: 20px;
+      padding:5px 7px;
+
+    }
+    a:hover{
+      color:white;
+      background-color: rgb(0, 102, 255);
+      text-decoration: none;
+      transition: 0.4s;
+    }
+
+    .style22 {
+      /* padding-left: 180px; */
+      /* font-family: 'Righteous'; */
+      color: white;
+    }
+    .style47{
+         padding-left: 140px;
+        color: rgb(0, 102, 255);
+        font-family: 'Righteous';
+    }
+
+    .row {
+      padding-left: 300px;
+    }
+    .form-group{
+      border-radius: 5px;
+      padding-left: 5px;
+    }
+    .style19{
+      padding-left: 10px;
+    }
+    option{
+      color: rgba(0, 0, 0, 0.767);
+    }
+    .btn{
+      color:rgb(0, 102, 255);
+      background-color: whitesmoke;
+    }
+    .btn:hover{
+      color:whitesmoke;
+      background-color: rgb(0, 102, 255);
+    }
+    tr{
+      padding:10px;
+    }
+    .gender4{
+      padding:6px;
+    }
+    
+  </style>
+</head>
+
+<body>
+  <div class="container-fluid">
+    <div>
+      <h2 class="text-center style1" id="title">Prediction Of Used Cars and Bikes Prices Using Machine Learning Models
+      </h2>
+      <p class="text-center">
+        <span class="style1"><small id="passwordHelpInline" class="text-muted">
+
+          </small></span>
+      </p>
+      <hr>
+      <div class="row">
+        <div class="col-md-5">
+          <form role="form" method="POST">
+            {% csrf_token %}
+            <fieldset>
+              <p>{% load static %}
+                <img src="https://cdn.dribbble.com/users/751212/screenshots/2510592/registerflow_v1r1.gif"
+                  alt="My image">
+                  <p
+                 class="style47 ">REGISTER YOUR DETAILS HERE !!! </p>
+              </p>
+              <table width="900" height="200" border="0" align="center">
+                <tr>
+                  <td width="184" class="style19 style2">Enter Username
+                  </td>
+                  <td width="199"><span class="form-group">
+                      <input type="text" name="username" id="username" placeholder="User Name" required="required" />
+                    </span></td>
+                  <td width="256" class="style3 style22 style2">Enter Password
+                  </td>
+                  <td  class="form-group">
+                    <input type="password" name="password"  placeholder="Password" required="required" />
+                  </td>
+                  
+                </tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                
+                <tr>
+                  <td height="47" class="style19 style2">Enter EMail Id
+                  </td>
+                  <td class="form-group">
+                    <input type="email" name="email" id="email" placeholder="Enter Email " required="required" />
+                  </td>
+                  <td class="style3 style22 style2">Enter Address </td>
+                  <td class="form-group">
+                    <textarea name="address" placeholder="Enter Address "></textarea>
+                    
+                  </td>
+                </tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <tr>
+                  <td height="37" class="style19 style2">Enter Gender
+                  </td>
+                  <td class="gender4"><select name="gender">
+                      <option>----Select Gender ----</option>
+                      <option>Male</option>
+                      <option>Female</option>
+                    </select> </td>
+                  <td class="style3 style22 style2">Enter Mobile Number
+                  </td>
+                  <td class="form-group">
+                    <input type="number" name="phoneno" id="phoneno" placeholder="Enter Mobile Number"
+                      required="required" />
+                  </td>
+                </tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <tr>
+                  <td class="style19 style2">Enter Country Name </td>
+                  <td class="form-group">
+                    <input type="text" name="country" id="country" placeholder="Enter Country Name"
+                      required="required" />
+                  </td>
+                  <td class="style3 style22 style2">Enter State Name
+                  </td>
+                  <td class="form-group">
+                      <input type="text" name="state" id="state" placeholder="Enter State Name" required="required" />
+                    </td>
+                </tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <tr>
+                  <td class="style19 style2">Enter City Name </td>
+                  <td class="form-group">
+                      <input type="text" name="city" id="city" placeholder="Enter City Name" required="required" />
+                    </td>
+                  
+
+                  <td><input type="submit" class="btn" name="submit" value="Register" /></td>
+                </tr>
+              </table>
+            </fieldset>
+            <div><br>
+              <button class="btn btn-lg ">
+          </form>
+        </div>
+        <table width="513" border="0" align="center">
+          <tr>
+            <td width="424" >
+              <div align="center" class="style23">
+                <div align="left" class="style2">Registered Status</strong></span><span
+                    class="style7 style2 style5"> ::</span> <span
+                    class="style8 style3"><strong>{{object}}</strong></span></div>
+              </div>
+            </td>
+
+        </table>
+
+
+        <br>
+        <!-- <p align="center"><span class="active"><span class="style12 style10 style1"><a
+                href="{% url 'login' %}"></a></span></span></p> -->
+        <table width="272" border="0" align="center">
+          <tr>
+            <td >
+              <div align="center"><a href="{% url 'login' %}" class="style6">Remote User </a></div>
+            </td>
+            <td >
+              <div align="center"><a href="{% url 'serviceproviderlogin' %}" class="style6">Service Provider </a></div>
+            </td>
+          </tr>
+        </table>
+        <p align="center">&nbsp;</p>
+        <div class="col-md-2">
+          <!-------null------>
+        </div>
+
+        <div class="col-md-5"> </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+
+
+</html>
